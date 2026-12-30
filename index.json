@@ -1,0 +1,50 @@
+{
+  "name": "RU Comics",
+  "badgeLabel": "RUC",
+  "signingKey": "607630d38071af9bea680512e861eac02ecb6fff56b5f5e6c52478c5319b4f4e",
+  "iconUrl": "https://raw.githubusercontent.com/SaintZahary/ru-comics-tachimanga/main/icon.png",
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Pepper & Carrot RU",
+        "packageName": "eu.kanade.tachiyomi.extension.ru.revoyshelf",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/SaintZahary/ru-comics-tachimanga/main/tachiyomi-ru.revoyshelf-v1.4.1.jar",
+          "iconUrl": "https://raw.githubusercontent.com/SaintZahary/ru-comics-tachimanga/main/icon.png"
+        },
+        "extensionLib": "1.4",
+        "versionCode": "1",
+        "versionName": "1.4.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "name": "Pepper & Carrot RU",
+            "id": "6582019301746275031",
+            "language": "ru",
+            "homeUrl": "https://www.peppercarrot.com"
+          }
+        ]
+      },
+      {
+        "name": "xkcd RU",
+        "packageName": "eu.kanade.tachiyomi.extension.ru.xkcdshelf",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/SaintZahary/ru-comics-tachimanga/main/tachiyomi-ru.xkcdshelf-v1.4.1.jar",
+          "iconUrl": "https://raw.githubusercontent.com/SaintZahary/ru-comics-tachimanga/main/icon.png"
+        },
+        "extensionLib": "1.4",
+        "versionCode": "1",
+        "versionName": "1.4.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "name": "xkcd RU",
+            "id": "4917839253910286347",
+            "language": "ru",
+            "homeUrl": "https://xkcd.ru"
+          }
+        ]
+      }
+    ]
+  }
+}
